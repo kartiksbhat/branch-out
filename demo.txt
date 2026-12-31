@@ -1,0 +1,18 @@
+add 50 30 70 20 40 60 80 65
+add 40 90
+show
+find 65
+find 55
+in
+pre
+post
+stats
+remove 20
+remove 60
+remove 50
+show
+in
+pre
+post
+stats
+quit

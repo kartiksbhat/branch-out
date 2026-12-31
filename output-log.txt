@@ -1,0 +1,50 @@
+Branch Out: a binary search tree of whole numbers. Type help for the commands.
+tree> add 50 30 70 20 40 60 80 65
+Added 8 values.
+tree> add 40 90
+Added 1 of 2 values. Already in the tree: 40
+tree> show
+            90
+        80
+    70
+            65
+        60
+50
+        40
+    30
+        20
+tree> find 65
+65 is in the tree.
+tree> find 55
+55 is not in the tree.
+tree> in
+In-order:   20 30 40 50 60 65 70 80 90
+tree> pre
+Pre-order:  50 30 20 40 70 60 65 80 90
+tree> post
+Post-order: 20 40 30 65 60 90 80 70 50
+tree> stats
+9 values in 4 levels, from 20 to 90.
+tree> remove 20
+Removed 20.
+tree> remove 60
+Removed 60.
+tree> remove 50
+Removed 50.
+tree> show
+            90
+        80
+    70
+65
+        40
+    30
+tree> in
+In-order:   30 40 65 70 80 90
+tree> pre
+Pre-order:  65 30 40 70 80 90
+tree> post
+Post-order: 40 30 90 80 70 65
+tree> stats
+6 values in 4 levels, from 30 to 90.
+tree> quit
+Goodbye.
